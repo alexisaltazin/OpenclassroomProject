@@ -1,0 +1,54 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 20px; 
+    background-color: #f4f4f9; 
+}
+.container { 
+    max-width: 900px; 
+    margin: auto; 
+    background: white; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
+h1 { 
+    color: #333; 
+    border-bottom: 2px solid #007bff; 
+    padding-bottom: 10px; 
+}
+h2 { 
+    color: #007bff; 
+    margin-top: 20px; 
+}
+h3 { 
+    margin-top: 15px; 
+    color: #28a745; 
+}
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 10px; 
+}
+th, td { 
+    border: 1px solid #ddd; 
+    padding: 12px; 
+    text-align: left; 
+}
+/* Styles de l'en-tête de tableau */
+th { 
+    background-color: #B3E5FC; 
+    color: #333; 
+} 
+.error { 
+    color: red; 
+    font-weight: bold; 
+}
+.details-list { 
+    list-style: none; 
+    padding: 0; 
+}
+.details-list li { 
+    margin-bottom: 5px; 
+    padding-left: 15px; 
+    border-left: 2px solid #ccc; 
+}
