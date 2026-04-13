@@ -34,9 +34,9 @@ th, td {
     padding: 12px; 
     text-align: left; 
 }
-/* Styles de l'en-tête des tableaux */
+/* Styles de l'en-tête des tableaux (was B3E5FC) */
 th { 
-    background-color: #B3E5FC; 
+    background-color: #B3E2F0; 
     color: #333; 
 } 
 .error { 
